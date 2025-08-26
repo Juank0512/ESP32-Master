@@ -175,7 +175,7 @@ void loop() {
         }
 
         idx++;
-        delay(20);
+        delay(200);
     }
 }
 
@@ -286,4 +286,3 @@ void enviarPaquetesBLE() {
     // Reiniciar estado del protocolo
     slaveDone = false;
 }
-
